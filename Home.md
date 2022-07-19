@@ -2,6 +2,8 @@
 
 ### All Microservices Offered by Middleware That are Accessible through REST APIs
 
+![System Architecture](https://github.com/RT-DSP/SHArM/blob/main/System%20Architecture.png)
+
 [Original Article link]()
 
 A RESTful API is an architectural style for an application program interface (API) that uses HTTP requests to access and use data.
