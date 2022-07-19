@@ -13,4 +13,3 @@ devices (outlets),
 
 • Configure: Responsible for the middleware configuration. 
 
-[Link Full code](https://github.com/RT-DSP/SHArM/blob/main/APIs_REST.json)
