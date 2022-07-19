@@ -19,4 +19,4 @@ The middleware communicates with devices (e.g., smart outlets and smart meters) 
 }
 ``````
 
-[full code]()
+[full code](https://github.com/RT-DSP/SHArM/blob/main/APIs_REST.json)
