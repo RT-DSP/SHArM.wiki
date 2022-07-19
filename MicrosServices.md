@@ -12,3 +12,4 @@ computing software and the client applications,
 devices (outlets),
 
 • Configure: Responsible for the middleware configuration. 
+
