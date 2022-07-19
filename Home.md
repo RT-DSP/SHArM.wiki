@@ -4,7 +4,7 @@
 
 ![System Architecture](https://github.com/RT-DSP/SHArM/blob/main/System%20Architecture.png)
 
-[Original Article link]()
+[Original Article link](https://github.com/ruan-math/MDW_Copel_access/blob/main/MDW_Copel_access.pdf)
 
 A RESTful API is an architectural style for an application program interface (API) that uses HTTP requests to access and use data.
 This data can be used for types of GET, PUT, POST and DELETE requests, which refer to reading, updating, creating and deleting resource-related operations.
