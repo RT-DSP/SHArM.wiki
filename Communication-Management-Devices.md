@@ -23,4 +23,4 @@ The middleware communicates with devices (e.g., smart outlets and smart meters) 
 }
 ``````
 
-[link full code](https://app.swaggerhub.com/apis/ruan-math/mdw-api/v1)
+[link full code Swagger](https://app.swaggerhub.com/apis/ruan-math/mdw-api/v1)
