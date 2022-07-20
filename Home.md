@@ -20,4 +20,4 @@ A RESTful API breaks down a transaction to create a series of small modules. Eac
  Django REST is a framework that uses the patterns of a REST architecture to build websites with applications
 RESTful.
 
-[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=APIs&hide_border=)](https://git.io/streak-stats)
+
