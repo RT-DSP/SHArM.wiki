@@ -1,5 +1,7 @@
 # Welcome to Documentation of APIs REST Middleware!
 
+![Badge em Desenvolvimento](http://img.shields.io/static/v1?label=STATUS&message=EM%20DESENVOLVIMENTO&color=GREEN&style=for-the-badge)
+
 ### All Microservices Offered by Middleware That are Accessible through REST APIs
 
 ![System Architecture](https://github.com/RT-DSP/SHArM/blob/main/System%20Architecture.png)
@@ -19,5 +21,4 @@ A RESTful API breaks down a transaction to create a series of small modules. Eac
  This modularity gives developers a lot of flexibility.
  Django REST is a framework that uses the patterns of a REST architecture to build websites with applications
 RESTful.
-
 
