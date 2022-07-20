@@ -1,6 +1,6 @@
 # Welcome to Documentation of APIs REST Middleware!
 
-![Badge em Desenvolvimento](http://img.shields.io/static/v1?label=STATUS&message=EM%20DESENVOLVIMENTO&color=GREEN&style=for-the-badge)
+![Badge development](http://img.shields.io/static/v1?label=states&message=%20development&color=GREEN&style=for-the-badge)
 
 ### All Microservices Offered by Middleware That are Accessible through REST APIs
 
