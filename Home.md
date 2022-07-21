@@ -4,7 +4,7 @@
 
 ### All Microservices Offered by Middleware That are Accessible through REST APIs
 
-![System Architecture](https://github.com/RT-DSP/SHArM/blob/main/System%20Architecture.png)
+![System Architecture]()
 
 [Original Article link]()
 
